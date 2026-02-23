@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "루리웹 스크랩 정리기",
+  "version": "2.0",
+  "description": "현재 페이지의 스크랩을 탐색하여 삭제된 게시물을 찾아 체크해줍니다.",
+  "host_permissions": [
+    "*://*.ruliweb.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://bbs.ruliweb.com/member/mypage/scrap*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
