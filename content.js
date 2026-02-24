@@ -101,7 +101,7 @@ async function startScan() {
             errorCount++;
         }
         
-        await delay(200); 
+        await delay(400); 
     }
 
     // 탐색 완료 후 UI 업데이트
